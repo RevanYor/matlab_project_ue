@@ -13,7 +13,7 @@ for alfa = 10:10:80
 
   t = (v0 * sin(a) + sqrt((v0 * sin(a))^2 + 2 * g * h)) / g; % Obtem o Tempo
   r = v0 * cos(a) * t; % Obtem o alcance
-  x = linspace(0,r,40); % O eixo X
+  x = linspace(0,r); % O eixo X
   ap = h + v0 * sin(a) * t - (1/2) * g * t^2; % O apogeu
   y = h + x * tan(a) - g * x.^2 / (2 * v0^2 * cos(a)^2); % A equacao Cartesiana de trajetoria, o Y
 
