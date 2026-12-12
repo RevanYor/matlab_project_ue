@@ -25,3 +25,5 @@ for alfa = 10:10:80
   title('Lancamento de um projetil')
 
 end
+
+

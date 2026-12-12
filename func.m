@@ -1,8 +1,8 @@
 clearvars
 clc
 
-v = 30;
-alfa = 45;
+v = 16.672;
+alfa = 59.036;
 h1 = 10;
 
 datos(v, alfa, h1);
