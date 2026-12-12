@@ -10,4 +10,5 @@ function[t, r, ap] = datos(v, alfa, h1)
  r = v0 * cos(a) * t
  ap = h + v0^2 * sin(a)^2 / (2 * g)
 
+  a
 end
